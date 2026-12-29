@@ -6,7 +6,7 @@ export function Logo({ className }: { className?: string }) {
   return (
     <Link to="/" className={cn("flex shrink-0 items-center", className)} aria-label="Alliantie — início">
       <img
-        src={logo.url}
+        src="/images/alliantie-simbolo.png"
         alt="Alliantie Assessoria"
         className="h-9 w-auto sm:h-10"
         width={2400}
