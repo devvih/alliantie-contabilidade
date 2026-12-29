@@ -15,8 +15,8 @@ export const contato = {
   whatsapp: "5511987310052", // apenas números, com DDI 55 + DDD
   telefoneExibicao: "(11) 98731-0052",
   email: "contato.alliatie@gmail.com",
-  endereco: "Av. Cruzeiro do Sul, 925 - Rochdale, Osasco - SP, 06226-006",
-  horario: "Segunda a sexta, 8h às 18h",
+  endereco: "Av. Cruzeiro do Sul, 925 - Sala 7 - Rochdale, Osasco - SP, 06226-006",
+  horario: "Segunda a sexta, 8:30h às 17:30h",
 };
 
 export function whatsappLink(mensagem?: string) {
