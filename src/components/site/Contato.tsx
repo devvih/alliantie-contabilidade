@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
-import { Clock, Mail, MapPin, MessageCircle, Send } from "lucide-react";
+import { Clock, Mail, MapPin, Send } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa6";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { contato, servicos, whatsappLink } from "@/lib/site-content";
@@ -13,7 +14,7 @@ import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
 const infos = [
-  { icone: MessageCircle, rotulo: "WhatsApp", valor: contato.telefoneExibicao, href: whatsappLink() },
+  { icone: FaWhatsapp, rotulo: "WhatsApp", valor: contato.telefoneExibicao, href: whatsappLink() },
   { icone: Mail, rotulo: "E-mail", valor: contato.email, href: `mailto:${contato.email}` },
   { icone: MapPin, rotulo: "Endereço", valor: contato.endereco },
   { icone: Clock, rotulo: "Atendimento", valor: contato.horario },

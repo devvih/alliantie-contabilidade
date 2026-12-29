@@ -1,4 +1,5 @@
-import { Clock, Mail, MapPin, MessageCircle, Navigation } from "lucide-react";
+import { Clock, Mail, MapPin, Navigation } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa6";
 import { Button } from "@/components/ui/button";
 import { contato, mapaEmbedUrl, mapaLink, whatsappLink } from "@/lib/site-content";
 import { Reveal } from "./Reveal";
@@ -6,7 +7,7 @@ import { SectionHeading } from "./SectionHeading";
 
 const infos = [
   { icone: MapPin, rotulo: "Endereço", valor: contato.endereco },
-  { icone: MessageCircle, rotulo: "WhatsApp", valor: contato.telefoneExibicao, href: whatsappLink() },
+  { icone: FaWhatsapp, rotulo: "WhatsApp", valor: contato.telefoneExibicao, href: whatsappLink() },
   { icone: Mail, rotulo: "E-mail", valor: contato.email, href: `mailto:${contato.email}` },
   { icone: Clock, rotulo: "Atendimento", valor: contato.horario },
 ];
