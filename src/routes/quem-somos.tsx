@@ -52,10 +52,8 @@ function QuemSomosPage() {
             <img
               src="/images/tres-aliancas.png"
               alt="Alliantie Assessoria — três alianças entrelaçadas"
-              className="h-auto w-full max-w-md"
+              className="h-full w-full scale-150 object-cover"
               loading="lazy"
-              width={2400}
-              height={519}
             />
           </Reveal>
           <Reveal delay={120}>
