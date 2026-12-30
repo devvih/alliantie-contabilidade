@@ -12,7 +12,7 @@ export function Logo({ className }: { className?: string }) {
         width={2400}
         height={519}
       />
-      <span className="ml-3 text-lg font-semibold uppercase tracking-widest">Alliantie</span>
+      <span className="ml-3 font-display text-xl font-bold uppercase tracking-wide">Alliantie</span>
     </Link>
   );
 }
