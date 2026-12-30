@@ -48,7 +48,7 @@ function QuemSomosPage() {
       </section>
       <section className="bg-surface py-24 sm:py-32">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2">
-          <Reveal className="flex aspect-[4/3] items-center justify-center rounded-md border border-primary/30 bg-card p-8">
+          <Reveal className="aspect-[4/3] overflow-hidden rounded-md border border-primary/30 bg-card">
             <img
               src="/images/tres-aliancas.png"
               alt="Alliantie Assessoria — três alianças entrelaçadas"
