@@ -50,7 +50,7 @@ function QuemSomosPage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2">
           <Reveal className="flex aspect-[4/3] items-center justify-center rounded-md border border-primary/30 bg-card p-8">
             <img
-              src={logo.url}
+              src="/images/tres-aliancas.png"
               alt="Alliantie Assessoria — três alianças entrelaçadas"
               className="h-auto w-full max-w-md"
               loading="lazy"
