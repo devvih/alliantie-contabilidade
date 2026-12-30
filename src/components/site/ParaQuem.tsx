@@ -91,7 +91,7 @@ export function ParaQuem({ variant = "split" }: { variant?: "split" | "timeline"
         <Reveal className="relative lg:-mr-[max(1.5rem,calc((100vw-72rem)/2+1.5rem))]" delay={150}>
           <div className="gold-frame -inset-y-5 -left-5 right-0 rounded-l-sm mt-10 lg:mt-16" aria-hidden />
           <img
-            src={escritorio.url}
+            src="images/escritorio.jpg"
             alt="Mesa de escritório elegante com caneca, notebook e caderno sob luz dourada"
             className="relative mt-10 aspect-[4/3] w-full object-cover lg:mt-16 lg:aspect-auto lg:h-[520px]"
             loading="lazy"
